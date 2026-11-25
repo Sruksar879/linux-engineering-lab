@@ -1,0 +1,5 @@
+Linux is an open source operating system.
+Linux distributions such as Ubuntu, Debian, Red Hat Enterprise Linux and
+Amazon Linux Package.
+Linux uses a single hierarchical filesystem beginning at /, called the
+root directory.
