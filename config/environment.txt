@@ -1,2 +1,2 @@
-Application Environment: Production
+Application Environment: Development
 Application Port: 8000
