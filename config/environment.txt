@@ -1,3 +1,2 @@
-Application Environment: Default
+Application Environment: Development
 Application Port: 8000
-
